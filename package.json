@@ -17,8 +17,8 @@
     "kaplay": "3001.0.19"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@types/node": "26.6.11",
     "easytimer.js": "4.6.0",
